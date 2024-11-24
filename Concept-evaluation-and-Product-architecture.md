@@ -25,9 +25,9 @@
 |  |Use of Standard Parts | datum | datum| 
 |  |Cost | datum | datum| 
 |3 | Safety | 18 | No dangerous materials are used|
-|  |Ease of Use | 7 | use of simple controls,such as a joystick or buttons| 
+|  |Ease of Use | 7 | use of simple controls, such as a joystick or buttons| 
 |  |Portability | -10 | use of heavy materials in making the machine it is difficult for movement| 
-|  |Use of Standard Parts | 6 | use of motors ,wiring,frame ,glass material,etc.which is of standard ones| 
+|  |Use of Standard Parts | 6 | use of motors, wiring, frame, glass material, etc. Which is of standard ones| 
 |  |Cost | -6 | cost of external things are more| 
 |4 | Safety | 9 | No harmful materials are used|
 |  |Ease of Use | 7 | mobile sensor and push button for easy usage| 
@@ -39,3 +39,6 @@
 |  |Portability | -10 | use of heavy material which face difficulty for movement|
 |  |Maintenance | 12 | it is easy to maintain because the material are fixed at one place|
 |  |Cost | -6 | external objects are needed more and kit cost is expensive |
+
+# **5.2 SELECTED DESIGN**
+
