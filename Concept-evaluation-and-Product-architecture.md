@@ -1,4 +1,4 @@
-# **Pugh Chart**   
+# **PUGH CHART**   
 |Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 | Design 5 |
 |-- | -- | --| -- | -- | -- | -- |
 |Safety | 9 | ++ | datum | ++ | + | ++ |
@@ -9,3 +9,33 @@
 |Score(+) |   | 38 |   | 31 | 16 | 38 |
 |Score (-) |   | 5 |   | 11 | 17 | 16 |
 |Total |   | 33 | 0 | 20 | -1 | 22 |
+ 
+# **5.1 JUSTIFICATION FOR SCORE GIVEN**
+
+|Design No. | Objective | Score Allocated | Justification for the Score |
+|-- | -- | -- | -- |
+|1 | safety | 18 | No harmful materials are used because it's safety with compare to datum | 
+|  |Ease of Use | 14 | Just movementing controller because It's not difficult one to play this game| 
+ | |Portability | -5 | Sensitive materials added this project like Arduino and grabber if its disconnected it tooks time to repair it again | 
+|  |Maintenance | 7 | Added simple mechanism because Can't use too much energy | 
+|  |Cost | 0 | External objects are needed more and kit cost is neutral | 
+|2 | Safety | datum | datum |
+|  |Ease of Use | datum | datum| 
+|  |Portability | datum | datum| 
+|  |Use of Standard Parts | datum | datum| 
+|  |Cost | datum | datum| 
+|3 | Safety | 18 | No dangerous materials are used|
+|  |Ease of Use | 7 | use of simple controls,such as a joystick or buttons| 
+|  |Portability | -10 | use of heavy materials in making the machine it is difficult for movement| 
+|  |Use of Standard Parts | 6 | use of motors ,wiring,frame ,glass material,etc.which is of standard ones| 
+|  |Cost | -6 | cost of external things are more| 
+|4 | Safety | 9 | No harmful materials are used|
+|  |Ease of Use | 7 | mobile sensor and push button for easy usage| 
+|  |Portability | -5 | it is portable but being portable the instruments may get damaged|
+|  |Use of Standard Parts | -6 | mobile sensor and push button are used|
+|  |Cost | -12 | expensive materials are used|
+|5 | Safety | 18 | No injurious material is used| 
+|  |Ease of Use | 14 | It is easy to play with the help of joystick|
+|  |Portability | -10 | use of heavy material which face difficulty for movement|
+|  |Maintenance | 12 | it is easy to maintain because the material are fixed at one place|
+|  |Cost | -6 | external objects are needed more and kit cost is expensive |
