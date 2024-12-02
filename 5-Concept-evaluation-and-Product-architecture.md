@@ -41,4 +41,10 @@
 |  |Cost | -6 | external objects are needed more and kit cost is expensive |
 
 # **5.2 SELECTED DESIGN**
+## 5.3 PRODUCT ARCHITECTURE                 
+
+## 5.4 FUNCTION CLUSTERING
+
+## 5.5 SUBSYSTEM LIST
+
 
