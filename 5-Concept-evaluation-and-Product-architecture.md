@@ -47,4 +47,30 @@
 
 ## 5.5 SUBSYSTEM LIST
 
+   |SL. No.| Subsystem|
+   |-------|----------|
+   |1|Clawing unit|
+   |2|Collecting unit|
+   |3|Indication unit|
+
+
+5.6 INTERACTION BETWEEN SUBSYSTEMS
+
+|Clawing unit | Collecting unit | indication|
+|-------------|-----------------|-----------|
+ |1|Spatial | yes | no|
+|2|Data | yes | yes|
+ |3|Material | no | no|
+  
+|Collecting unit | Clawing Unit | Indication|
+|1|Spatial | yes | yes|
+|2|Data | yes | yes|
+|3|Material | no | no|
+  
+|Indication unit | Collecting Unit | Clawing Unit|
+|1|Spatial | yes | no|
+|2|Data | yes | yes|
+|3|Material | no | no|
+
+
 
