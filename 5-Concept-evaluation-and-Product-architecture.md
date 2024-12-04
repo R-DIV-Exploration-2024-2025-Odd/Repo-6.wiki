@@ -41,9 +41,12 @@
 |  |Cost | -6 | external objects are needed more and kit cost is expensive |
 
 # **5.2 SELECTED DESIGN**
+![WhatsApp Image 2024-12-04 at 6 25 38 PM](https://github.com/user-attachments/assets/45044cdf-db89-4d6a-9cdd-ad6660c40a24)
+
 ## 5.3 PRODUCT ARCHITECTURE                 
 
 ## 5.4 FUNCTION CLUSTERING
+![image](https://github.com/user-attachments/assets/f5f72139-c725-41f5-9e03-4bbeee72af0f)
 
 ## 5.5 SUBSYSTEM LIST
 
