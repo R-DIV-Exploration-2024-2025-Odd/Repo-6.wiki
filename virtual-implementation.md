@@ -38,6 +38,54 @@ DC MOTOR
 ![WhatsApp Image 2024-12-25 at 23 29 32_11ddca53](https://github.com/user-attachments/assets/82c90b4c-f0ba-4275-90bb-0f8375116a0b)
 
 
+6.2 3D Modelling
+--
+
+6.2.1 3D parts
+--
+
+base view
+--
+
+![WhatsApp Image 2024-12-25 at 23 06 27_e06ae15f](https://github.com/user-attachments/assets/8d366ffe-88e1-4ad0-b238-9b627fef9b12)
+
+
+top base
+
+--
+
+![WhatsApp Image 2024-12-25 at 23 06 37_e2ebc9bf](https://github.com/user-attachments/assets/6a5f5a1c-006d-493c-b17d-e074c7b618db)
+
+
+FRONT VIEW
+--
+
+![WhatsApp Image 2024-12-25 at 23 13 27_957f9676](https://github.com/user-attachments/assets/e04e27f5-b58a-455f-b03c-c723ec430977)
+
+TOP VIEW
+--
+![WhatsApp Image 2024-12-25 at 23 13 42_9ab0f238](https://github.com/user-attachments/assets/6f37a43c-478c-4ea3-a773-8ee991cf2c2c)
+
+SIDE VIEW (2) & BACK VIEW
+--
+
+![WhatsApp Image 2024-12-25 at 23 14 00_4828bffc](https://github.com/user-attachments/assets/b960042c-5654-4436-bc40-542fb822b8e3)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
